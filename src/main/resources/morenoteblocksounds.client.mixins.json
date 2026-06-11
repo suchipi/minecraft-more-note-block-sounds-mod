@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.suchipi.morenoteblocksounds.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"SoundPacketMixin",
+		"WeighedSoundEventsAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

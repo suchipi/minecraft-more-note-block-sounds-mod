@@ -1,0 +1,15 @@
+.DS_Store
+.tmp
+!.tmp/.gitkeep
+
+# Gradle / Loom build artifacts
+build/
+.gradle/
+run/
+
+# Java
+*.class
+
+# Python tooling
+__pycache__/
+tools/.venv/

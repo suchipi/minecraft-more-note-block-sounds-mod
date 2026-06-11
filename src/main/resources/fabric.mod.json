@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "morenoteblocksounds",
+	"version": "${version}",
+	"name": "More Note Block Sounds",
+	"description": "Configurable extra note block sounds: map any block placed beneath a note block to any sound, with per-sound tuning. Ships with amethyst footsteps, bone block break, and bamboo break. Client-side.",
+	"authors": [
+		"suchipi"
+	],
+	"contact": {
+		"sources": "https://github.com/suchipi/minecraft-more-note-block-sounds-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/morenoteblocksounds/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.suchipi.morenoteblocksounds.MoreNoteBlockSoundsClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "morenoteblocksounds.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
